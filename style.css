@@ -1,0 +1,105 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #5f768c, #c79a8a);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header span {
+  color: #ffe082;
+}
+
+header p {
+  margin: 10px 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #5f768c;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #333;
+  color: white;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #5f768c;
+}
+
+/* Social Icons */
+/* Remove underline from social icon links */
+.social-icons a {
+  text-decoration: none;  /* Removes the underline */
+  color: inherit;         /* Keeps the icon color same as set */
+  font-size: 1.5rem;      /* Optional: adjust icon size */
+  margin: 0 10px;         /* Optional: spacing between icons */
+}
+
+/* Optional: hover effect */
+.social-icons a:hover {
+  color: #0077b5; /* Example: change color on hover */
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+/* Projects */
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  background: #5f768c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
